@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ArtDisplayApp</string>
+    <string name="detail5">Fabian Bächli (2025)</string>
+    <string name="detail4">Marek Piwnicki (2025)</string>
+    <string name="detail3">Lerone Pieters (2025)</string>
+    <string name="detail2">Tanya Barrow (2025)</string>
+    <string name="detail1">Maxim Yuryshev (2025)</string>
+    <string name="description1">Waterlight Garden</string>
+    <string name="description2">Classic Blue Car</string>
+    <string name="description3">Brooklyn Waterfront Cityscape</string>
+    <string name="description4">Pastel Sunset Mountain Layers</string>
+    <string name="description5">Misty Mountain Sunrise</string>
+</resources>
